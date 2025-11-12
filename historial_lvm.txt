@@ -1,0 +1,76 @@
+    1  pwd
+    2  whoaimi
+    3  whoami
+    4  who
+    5  id
+    6  w
+    7  last
+    8  crear
+    9  clear
+   10  uname -a
+   11  free -h
+   12  lsblk
+   13  clear
+   14  lscpu
+   15  clear
+   16  ps aux
+   17  history
+   18  sudo apt install git
+   19  sudo apt outdate 
+   20  sudo apt update
+   21  sudo apt install git
+   22  pwd
+   23  clear
+   24  git clone https://github.com/Arianagambi580/TP
+   25  git clone htts://github.com/Arianagambi580/TP_02_Ariana-Gambi.git
+   26  git clone https://github.com/Arianagambi580/TP_02_Ariana-Gambi.git
+   27  cd TP_02_Ariana-Gambi/
+   28  sudo fdisk -l
+   29  sudo apt install lvm2
+   30  history
+   31  sudo fdisk -l
+   32  sudo fdisk /dev/sdc
+   33  sudo fdisk -l /dev/sdd
+   34  sudo fdisk -l
+   35  free 
+   36  sudo mkswap /dev/sdc1/
+   37  sudo mkswap /dev/sdc1
+   38  free -h
+   39  sudo swapon /dev/sdc1
+   40  free -h
+   41  cat /proc/swaps
+   42  sudo fdisk -l
+   43  sudo fdisk /dev/sdb
+   44  sudo fdisk -l
+   45  sudo pvs
+   46  sudo pv create /dev/sdc2 /dev/sdc3 /dev/sdc5 /dev/sdc6 /dev/sdd1 /dev/sdd2
+   47  sudo pvcreate /dev/sdc2 /dev/sdc3 /dev/sdc5 /dev/sdc6 /dev/sdd1 /dev/sdd2
+   48  sudo pvs
+   49  sudo fdisk /dev/sdd1
+   50  sudo pvcreate /dev/sdc2 /dev/sdc3 /dev/sdc5 /dev/sdc6 /dev/sdb1 /dev/sdb2
+   51  sudo pvs
+   52  clear
+   53  sudo vgcreate vg_datos /dev/sdb1 /dev/sdc2
+   54  sudo pvs
+   55  sudo vgcreate vg_web /dev/sdb2
+   56  sudo pvs
+   57  sudo lvcreate -L 1G -n lv_web1
+   58  sudo lvcreate -L 1G vg_web -n lv_web1
+   59  sudo lvcreate -L 512M vg_web -n lv_web2
+   60  sudo lvcreate -L 512M vg_web -n lv_web3
+   61  sudo pvs
+   62  sudo fdisk -l
+   63  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   64  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   65  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   66  ls -l
+   67  cd TP_02_Ariana-Gambi/
+   68  ls
+   69  clear
+   70  sudo pvs > pvs.txt
+   71  cat pvs.txt
+   72  sudo vgs > vgs.txt
+   73  cat vgs.txt
+   74  sudo lvs > lvs.txt
+   75  cat lvs.txt
+   76  history > historial_lvm.txt
